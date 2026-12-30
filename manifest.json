@@ -1,8 +1,8 @@
 {
   "name": "HadirGuru - Sistem Informasi Sekolah Terpadu",
   "short_name": "HadirGuru",
-  "description": "Aplikasi presensi guru GPS/selfie, izin & dinas luar, data siswa, e-rapor, tagihan SPP, dan papan pengumuman sekolah berbasis Supabase.",
-  "start_url": "./index.html",
+  "description": "Demo interaktif HadirGuru Edisi Supabase",
+  "start_url": "./demo.html",
   "display": "standalone",
   "background_color": "#0F274A",
   "theme_color": "#0F274A",
